@@ -6,9 +6,13 @@ A full-stack Task Manager app built using React (Vite) for the frontend and Node
 
 ## 📸 Screenshots
 
-![UI](./screenshots/ui.png)  
-![Add Task](./screenshots/add-task.png)  
-![Completed Task](./screenshots/completed.png)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/30174da6-f684-419f-adee-e753ed52d943" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c35f84a5-6043-4b3b-87f9-b8b791a95bb6" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4c2fe963-903f-4a4e-97c3-bef17ddc9051" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b3aba415-543f-4c89-9ce7-60fde5f63b00" />
 
 ---
 
